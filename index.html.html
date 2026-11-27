@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Capital Avenue Real Estate – Marketing Department AI Automation Proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Sora:wght@400;600;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050507;--panel:#0e0a10;--panel2:#1a0f18;--text:#fff3ee;--muted:#cdb4b0;--red:#e50914;--org:#ff6a00;--blue:#2d8cff;--line:rgba(229,9,20,.35);--a:var(--red);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:-20%;z-index:0;pointer-events:none;background:radial-gradient(40% 35% at 15% 20%,rgba(229,9,20,.5),transparent 70%),radial-gradient(35% 30% at 85% 15%,rgba(255,106,0,.35),transparent 70%),radial-gradient(45% 35% at 60% 90%,rgba(45,140,255,.4),transparent 70%);filter:blur(36px);animation:aur 18s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translate(4%,-3%) rotate(6deg) scale(1.1)}}
+body::after{content:"";position:fixed;left:-50%;right:-50%;bottom:0;height:45vh;z-index:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:60px 60px;transform:perspective(400px) rotateX(62deg);transform-origin:bottom;-webkit-mask-image:linear-gradient(to top,#000,transparent);mask-image:linear-gradient(to top,#000,transparent);animation:grid 3s linear infinite}
+@keyframes grid{to{background-position:0 60px}}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#spot{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(520px circle at var(--sx,50%) var(--sy,30%),rgba(255,106,0,.13),transparent 60%)}
+#grain{position:fixed;inset:0;z-index:4;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px);opacity:.7}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:5;background:linear-gradient(90deg,var(--red),var(--org),var(--blue));box-shadow:0 0 14px var(--red)}
+#intro{position:fixed;inset:0;z-index:9;background:#000;display:flex;justify-content:center;align-items:stretch;pointer-events:none;animation:out .8s 1.9s forwards}
+#intro i{flex:1;margin:0 .4vw;background:linear-gradient(var(--blue),var(--red),var(--org));transform:scaleY(0);transform-origin:bottom;filter:blur(3px) drop-shadow(0 0 24px var(--red));animation:bar 1.5s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.09s)}
+@keyframes bar{50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:.1}}
+@keyframes out{to{opacity:0;visibility:hidden}}
+main{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:0 20px 100px}
+h1,h2,h3{margin:0;line-height:1.12}
+.hero{min-height:94vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:26px}
+.hero>*{opacity:0;transform:translateY(26px);animation:rise 1s cubic-bezier(.2,.8,.2,1) calc(1.7s + var(--d,0s)) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.scene{width:190px;height:190px;perspective:700px;position:relative;margin-bottom:18px;--d:0s}
+.globe{position:absolute;inset:0;transform-style:preserve-3d;animation:g3 16s linear infinite}
+@keyframes g3{to{transform:rotateX(18deg) rotateY(360deg)}}
+.globe i{position:absolute;inset:0;border-radius:50%;border:2px solid var(--red);box-shadow:0 0 16px var(--red),inset 0 0 16px var(--red);transform:rotateY(var(--r))}
+.globe i:nth-child(even){border-color:var(--org);box-shadow:0 0 16px var(--org),inset 0 0 16px var(--org)}
+.globe i.eq{transform:rotateX(90deg);border-color:var(--blue);box-shadow:0 0 18px var(--blue),inset 0 0 18px var(--blue)}
+.globe i.eq2{transform:rotateX(90deg) translateZ(55px) scale(.82);border-color:var(--blue);box-shadow:0 0 14px var(--blue)}
+.globe i.eq3{transform:rotateX(90deg) translateZ(-55px) scale(.82);border-color:var(--blue);box-shadow:0 0 14px var(--blue)}
+.scene b{position:absolute;inset:0;display:grid;place-items:center;font-size:46px;animation:pu 2.4s ease-in-out infinite;filter:drop-shadow(0 0 18px var(--org))}
+@keyframes pu{50%{transform:scale(1.2);filter:drop-shadow(0 0 30px var(--red))}}
+.scene::before,.scene::after{content:"";position:absolute;border-radius:50%;animation:sp 7s linear infinite}
+.scene::before{inset:-18px;background:radial-gradient(circle at 50% 0,var(--blue) 0 5px,transparent 6px);filter:drop-shadow(0 0 9px var(--blue))}
+.scene::after{inset:-38px;animation-duration:11s;animation-direction:reverse;background:radial-gradient(circle at 50% 0,var(--org) 0 4px,transparent 5px);filter:drop-shadow(0 0 9px var(--org))}
+@keyframes sp{to{transform:rotate(360deg)}}
+h1{--d:.15s;font:900 clamp(32px,7.2vw,76px)/1.05 Orbitron,Sora,sans-serif;letter-spacing:.02em;background:linear-gradient(100deg,var(--red),var(--org),var(--blue),var(--red));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(229,9,20,.55))}
+.hero>h1{animation:rise 1s cubic-bezier(.2,.8,.2,1) 1.85s forwards,shine 6s linear infinite,gl 7s steps(1) 4s infinite}
+@keyframes shine{to{background-position:250% 0}}
+@keyframes gl{0%,92%,100%{transform:none}93%{transform:translate(-5px,1px) skewX(6deg);filter:drop-shadow(4px 0 var(--blue))}95%{transform:translate(5px,-1px);filter:drop-shadow(-4px 0 var(--org))}97%{transform:translate(-2px,0)}}
+.sub{--d:.3s;font:600 clamp(18px,3.2vw,30px)/1.3 Sora,sans-serif;max-width:22ch}
+.sub::after{content:"";display:block;width:140px;height:3px;margin:24px auto 0;border-radius:3px;background:linear-gradient(90deg,transparent,var(--red),var(--org),var(--blue),transparent);box-shadow:0 0 18px var(--red);animation:scan 2.6s ease-in-out infinite}
+@keyframes scan{50%{width:280px}}
+.drop{--d:.6s;width:2px;height:70px;background:linear-gradient(var(--org),transparent);box-shadow:0 0 12px var(--org);position:relative;overflow:hidden}
+.drop::after{content:"";position:absolute;left:0;top:-30px;width:2px;height:30px;background:#fff;animation:fall 1.8s linear infinite}
+@keyframes fall{to{top:70px}}
+.sec{margin-top:80px}
+h2{font:900 clamp(24px,4.6vw,44px)/1.15 Orbitron,Sora,sans-serif;margin-bottom:22px;text-shadow:0 0 30px var(--a)}
+h3{font:600 clamp(20px,3vw,26px)/1.3 Sora,sans-serif;margin:46px 0 18px;color:var(--a);text-shadow:0 0 18px var(--a)}
+.lead{font-size:1.15em;max-width:68ch;margin:0 0 28px;padding:4px 0 4px 18px;border-left:3px solid var(--org);box-shadow:-8px 0 22px -10px var(--org)}
+.tag{font:600 clamp(20px,3vw,26px)/1.3 Sora,sans-serif;margin:36px 0 22px;display:flex;align-items:center;gap:12px}
+.tag::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 14px var(--blue);animation:p2 1.6s ease-in-out infinite}
+@keyframes p2{50%{transform:scale(1.7);opacity:.6}}
+.tl{position:relative;padding-left:56px;--p:0%}
+.tl::before{content:"";position:absolute;left:19px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.1)}
+.tl::after{content:"";position:absolute;left:19px;top:0;height:var(--p);width:2px;background:linear-gradient(var(--blue),var(--a));box-shadow:0 0 14px var(--a)}
+.step{position:relative;margin:0 0 16px;opacity:0;transform:translateY(34px) scale(.98);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.step.in{opacity:1;transform:none}
+.node{position:absolute;left:-44px;top:30px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--a);box-shadow:0 0 12px var(--a);transition:background .5s}
+.step.in .node{background:var(--a);animation:ping 2.2s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 var(--a)}70%,100%{box-shadow:0 0 0 14px transparent}}
+.acc{--mx:50%;--my:50%;position:relative;border-radius:18px;background:linear-gradient(var(--panel),var(--panel)) padding-box,linear-gradient(120deg,var(--a),var(--org),var(--blue)) border-box;border:1.5px solid transparent;overflow:hidden;transition:box-shadow .3s}
+.acc::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx) var(--my),color-mix(in srgb,var(--a) 28%,transparent),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+.acc:hover::before,.acc.open::before{opacity:1}
+.acc:hover,.acc.open{box-shadow:0 0 44px color-mix(in srgb,var(--a) 45%,transparent)}
+.head{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:16px;width:100%;padding:18px 20px;cursor:pointer;font:600 clamp(16px,2.4vw,20px)/1.3 Sora,sans-serif;position:relative}
+.head:focus-visible{outline:3px solid var(--blue);outline-offset:-3px;border-radius:18px}
+.ico{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:var(--panel2);box-shadow:inset 0 0 0 1px var(--line),0 0 16px color-mix(in srgb,var(--a) 50%,transparent);animation:fl 3.4s ease-in-out infinite}
+.step:nth-child(2n) .ico{animation-delay:-1.2s}.step:nth-child(3n) .ico{animation-delay:-2.2s}
+@keyframes fl{50%{transform:translateY(-4px) rotate(-5deg)}}
+.chev{margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--panel2);box-shadow:inset 0 0 0 1px var(--line);transition:transform .4s,background .3s}
+.chev::before{content:"";width:8px;height:8px;border-right:2px solid var(--org);border-bottom:2px solid var(--org);transform:translateY(-2px) rotate(45deg)}
+.acc.open .chev{transform:rotate(180deg);background:var(--a)}
+.acc.open .chev::before{border-color:#fff}
+.panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1)}
+.acc.open .panel{grid-template-rows:1fr}
+.panel>div{overflow:hidden}
+.panel p{margin:0;padding:0 22px 20px 82px;color:var(--muted)}
+.panel p:last-child{padding-bottom:24px}
+.vis{height:46px;margin:0 22px 18px 82px;border-radius:12px;background:var(--panel2);box-shadow:inset 0 0 0 1px var(--line);position:relative;overflow:hidden;display:flex;align-items:flex-end;gap:3px;padding:6px}
+.vis span{flex:1;height:100%;background:linear-gradient(var(--org),var(--red));border-radius:2px 2px 0 0;transform-origin:bottom;animation:bars 1.6s ease-in-out infinite;animation-delay:var(--w)}
+@keyframes bars{0%,100%{transform:scaleY(.15)}50%{transform:scaleY(var(--h))}}
+.v-scan{background:repeating-linear-gradient(90deg,var(--blue) 0 6px,transparent 6px 22px) 6px 50%/calc(100% - 12px) 8px no-repeat,var(--panel2)}
+.v-scan::after{content:"";position:absolute;top:0;bottom:0;width:60px;background:linear-gradient(90deg,transparent,rgba(255,106,0,.7),transparent);animation:sw 2.4s ease-in-out infinite}
+@keyframes sw{from{left:-60px}to{left:100%}}
+.v-film{background:repeating-linear-gradient(90deg,var(--panel2) 0 56px,var(--red) 56px 60px) 0 0/60px 100%,repeating-linear-gradient(90deg,#fff3 0 6px,transparent 6px 14px) 0 4px/100% 5px no-repeat;animation:fm 1.2s linear infinite}
+@keyframes fm{to{background-position:60px 0,0 4px}}
+.v-wave{background:linear-gradient(90deg,transparent,var(--blue),var(--red),var(--org),transparent) 0 50%/200% 4px no-repeat,var(--panel2);animation:wv 3s linear infinite}
+@keyframes wv{to{background-position:200% 50%,0 0}}
+.v-meter::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:0;border-radius:6px;background:linear-gradient(90deg,var(--org),var(--red));box-shadow:0 0 14px var(--red);animation:mt 4s ease-in infinite}
+@keyframes mt{80%,100%{width:calc(100% - 12px)}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.stat{position:relative;border-radius:18px;padding:24px;background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .2s}
+.stat::after{content:"";position:absolute;inset:-1px;border-radius:18px;background:conic-gradient(from 0deg,transparent 0 70%,var(--org),var(--red),var(--blue),transparent);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);padding:2px;animation:sp 5s linear infinite;pointer-events:none}
+.stat::before{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.14),transparent);transform:skewX(-20deg);animation:sh 4.5s ease-in-out infinite;pointer-events:none}
+.stat:nth-child(2)::before{animation-delay:1.5s}.stat:nth-child(3)::before{animation-delay:3s}
+@keyframes sh{60%,100%{left:130%}}
+.stat strong{display:block;font:600 clamp(18px,2.6vw,22px)/1.3 Sora,sans-serif;margin-bottom:8px;color:var(--org)}
+.stat span{color:var(--muted)}
+.stat .hl{color:#fff;font-weight:600;text-shadow:0 0 16px var(--red),0 0 4px var(--org)}
+.pg{margin-top:80px;display:inline-block;font:900 clamp(22px,4.2vw,38px)/1.2 Orbitron,Sora,sans-serif;padding-bottom:12px;border-bottom:3px solid;border-image:linear-gradient(90deg,var(--red),var(--org),var(--blue)) 1;margin-bottom:26px}
+.tw{overflow-x:auto;margin:26px 0 0;border-radius:18px;box-shadow:inset 0 0 0 1px var(--line),0 0 40px rgba(229,9,20,.18)}
+table{border-collapse:collapse;width:100%;min-width:600px;background:var(--panel)}
+th,td{text-align:left;padding:18px 20px;vertical-align:top}
+th{font:600 1em Sora,sans-serif;background:linear-gradient(90deg,var(--red),#7a0510);color:#fff}
+tr+tr td{border-top:1px solid var(--line)}
+tr.pro td{background:linear-gradient(90deg,rgba(45,140,255,.25),transparent);animation:rg 3s ease-in-out infinite}
+@keyframes rg{50%{box-shadow:inset 0 0 34px rgba(255,106,0,.3)}}
+td:first-child{font:600 1em Sora,sans-serif}
+.safe{--a:var(--blue)}.limit{--a:var(--red)}
+@media (max-width:560px){.panel p,.vis{padding-left:22px;margin-left:22px}.vis{padding-left:6px}.head{padding:16px}.tl{padding-left:44px}.node{left:-34px}.tl::before,.tl::after{left:13px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero>*,.step{opacity:1;transform:none}#intro{display:none}}
+</style>
+</head>
+<body>
+<div id="intro" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
+<div id="bar"></div><canvas id="net" aria-hidden="true"></canvas><div id="spot"></div><div id="grain"></div>
+<main>
+<header class="hero">
+  <div class="scene" aria-hidden="true"><div class="globe"><i style="--r:0deg"></i><i style="--r:30deg"></i><i style="--r:60deg"></i><i style="--r:90deg"></i><i style="--r:120deg"></i><i style="--r:150deg"></i><i class="eq"></i><i class="eq2"></i><i class="eq3"></i></div><b>✦</b></div>
+  <h1>Capital Avenue Real Estate</h1>
+  <p class="sub">Marketing Department AI Automation Proposal</p>
+  <div class="drop" aria-hidden="true"></div>
+</header>
+
+<section class="sec">
+  <h2>Automation Plan</h2>
+  <p class="lead">Using Claude Desktop with MCP (Model Context Protocol) Connectors, we can automate our social media publishing, video creation, and lead engagement:</p>
+  <div class="tag">Cost Breakdown &amp; Productivity Impact</div>
+  <div class="tl">
+  <div class="step"><i class="node"></i><div class="acc open"><button class="head" aria-expanded="true"><span class="ico">📅</span>Automated Multi-Platform Scheduling &amp; Context-Aware Comment Replies:<span class="chev"></span></button>
+    <div class="panel"><div><div class="vis v-scan" aria-hidden="true"></div>
+      <p>Connect Claude Desktop to Buffer via MCP to schedule and post across Instagram Business, Facebook Page, and YouTube during peak Abu Dhabi engagement hours.</p>
+      <p>Deliver context-aware, human-like comment replies modeled on past company responses we provide to Claude so it learns our reply pattern (via platform APIs/connectors alongside Buffer scheduling).</p>
+    </div></div></div></div>
+  <div class="step"><i class="node"></i><div class="acc"><button class="head" aria-expanded="false"><span class="ico">🎬</span>Photos to AI Videos &amp; WhatsApp Lead Auto-Reply:<span class="chev"></span></button>
+    <div class="panel"><div><div class="vis v-film" aria-hidden="true"></div>
+      <p>Turn raw property photos into short-form videos with captions and music via connected video APIs, publishing directly to YouTube (without connecting to our website server) and automatically repurposing clips and captions for Instagram Reels, Facebook, and WhatsApp.</p>
+      <p>Connect WhatsApp Business to greet leads, answer basic property questions, and reply automatically 24/7.</p>
+    </div></div></div></div>
+  <div class="step"><i class="node"></i><div class="acc"><button class="head" aria-expanded="false"><span class="ico">🏙️</span>Property Video Database &amp; CRM Video Sharing:<span class="chev"></span></button>
+    <div class="panel"><div><div class="vis bars" aria-hidden="true"></div>
+      <p>Build a structured property database with Claude linking every listing's photos, details, and generated realistic YouTube video links, adding those video links into the CRM so sales agents can share them with clients.</p>
+    </div></div></div></div>
+  <div class="step"><i class="node"></i><div class="acc"><button class="head" aria-expanded="false"><span class="ico">📈</span>Market Trend Monitoring &amp; Weekly Report:<span class="chev"></span></button>
+    <div class="panel"><div><div class="vis bars" aria-hidden="true"></div>
+      <p>Monitor trending real estate topics and compile weekly performance and engagement summaries across Instagram, Facebook, and YouTube into one report.</p>
+    </div></div></div></div>
+  <div class="step"><i class="node"></i><div class="acc"><button class="head" aria-expanded="false"><span class="ico">🌐</span>Bilingual (Arabic &amp; English) Captions &amp; Tags:<span class="chev"></span></button>
+    <div class="panel"><div><div class="vis v-wave" aria-hidden="true"></div>
+      <p>Generate clear English and Arabic property captions, YouTube descriptions, and hashtags tailored for each platform.</p>
+    </div></div></div></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="pg">Page 2: Cost Breakdown &amp; Productivity Impact</h2>
+  <div class="stats">
+    <div class="stat"><strong>Claude Desktop App (Pro Plan):</strong><span>~AED 73.50 / month ($20 USD/month via web, or ~AED 62.50/month billed annually).</span></div>
+    <div class="stat"><strong>Claude Code:</strong><span>Included in the Pro plan (AED 0 extra) — used to build integrations connecting photo folders, video apps, property database records, and scheduling tools.</span></div>
+    <div class="stat"><strong>Productivity Return:</strong><span>Automating video creation, captioning, and multi-platform scheduling saves <span class="hl">15–20+ hours</span> per week of manual work for <span class="hl">~AED 73.50/month</span>.</span></div>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>Plan</th><th>Monthly Cost (AED)</th><th>Coverage</th></tr></thead>
+    <tbody>
+      <tr><td>Claude Free</td><td>AED 0 / mo</td><td>Basic testing only; capped at 1 MCP connector and strict 5-hour usage limits</td></tr>
+      <tr class="pro"><td>Claude Pro (Desktop App + Claude Code)</td><td>~AED 73.50 / mo ($20 USD)</td><td>Full multi-tool automation, higher usage limits, and Claude Code used to build</td></tr>
+    </tbody></table></div>
+</section>
+
+<section class="sec">
+  <h2>Account Safety, Risk &amp; Limitations of Using Claude Free</h2>
+  <h3>1. Account Safety &amp; Risk Assessment</h3>
+  <div class="tl safe">
+  <div class="step"><i class="node"></i><div class="acc open"><button class="head" aria-expanded="true"><span class="ico">🛡️</span>Using Existing Company Accounts:<span class="chev"></span></button>
+    <div class="panel"><div><p>Safe to use our current Instagram, Facebook, and YouTube accounts through official APIs/Buffer—everything is fine as long as we are posting normally and do not over-comment so we won’t get a ban.</p></div></div></div></div>
+  <div class="step"><i class="node"></i><div class="acc"><button class="head" aria-expanded="false"><span class="ico">⏱️</span>Rate-Limited Replies:<span class="chev"></span></button>
+    <div class="panel"><div><p>Replying with controlled pacing only to real comments on our posts keeps accounts protected.</p></div></div></div></div>
+  <div class="step"><i class="node"></i><div class="acc"><button class="head" aria-expanded="false"><span class="ico">🔒</span>CRM Protection:<span class="chev"></span></button>
+    <div class="panel"><div><p>Only property video links are added to the CRM for client sharing—no private lead data is exposed.</p></div></div></div></div>
+  </div>
+
+  <h3 style="--a:var(--red)">2. Limitations of Using Claude Free Version</h3>
+  <div class="tl limit">
+  <div class="step"><i class="node"></i><div class="acc open"><button class="head" aria-expanded="true"><span class="ico">🔌</span>One MCP Connector Limit:<span class="chev"></span></button>
+    <div class="panel"><div><p>Access is limited to one connector at a time, so we can only do one task for free (for example, only Instagram via Buffer); doing more across platforms and video apps requires the Pro version.</p></div></div></div></div>
+  <div class="step"><i class="node"></i><div class="acc"><button class="head" aria-expanded="false"><span class="ico">⏳</span>Frequent 5-Hour Usage Lockouts:<span class="chev"></span></button>
+    <div class="panel"><div><div class="vis v-meter" aria-hidden="true"></div><p>Uploading property photos and running multi-step posting commands quickly hits the Free limit, pausing work for up to 5 hours.</p></div></div></div></div>
+  <div class="step"><i class="node"></i><div class="acc"><button class="head" aria-expanded="false"><span class="ico">🕹️</span>No Scheduled Background Tasks:<span class="chev"></span></button>
+    <div class="panel"><div><p>Cannot run automated schedules without manual prompting.</p></div></div></div></div>
+  <div class="step"><i class="node"></i><div class="acc"><button class="head" aria-expanded="false"><span class="ico">🧠</span>No Claude Code or Opus Access:<span class="chev"></span></button>
+    <div class="panel"><div><p>Lacks Claude Code (used to build integrations) and Opus models needed for smoother multi-step setups.</p></div></div></div></div>
+  <div class="step"><i class="node"></i><div class="acc"><button class="head" aria-expanded="false"><span class="ico">🗂️</span>No Shared Project Workspaces:<span class="chev"></span></button>
+    <div class="panel"><div><p>Lacks dedicated Project folders to store brand tone, past reply examples, and property records in one place.</p></div></div></div></div>
+  </div>
+</section>
+</main>
+<script>
+var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('.vis.bars').forEach(function(v){for(var i=0;i<28;i++){var s=document.createElement('span');s.style.setProperty('--h',(.3+Math.random()*.7).toFixed(2));s.style.setProperty('--w',(-Math.random()*1.6).toFixed(2)+'s');v.appendChild(s)}});
+document.querySelectorAll('.acc').forEach(function(a){
+  var b=a.querySelector('.head');
+  b.addEventListener('click',function(){var o=a.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  a.addEventListener('pointermove',function(e){var r=a.getBoundingClientRect();a.style.setProperty('--mx',(e.clientX-r.left)+'px');a.style.setProperty('--my',(e.clientY-r.top)+'px')});
+});
+document.querySelectorAll('.stat').forEach(function(s){
+  s.addEventListener('pointermove',function(e){var r=s.getBoundingClientRect();s.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*10+'deg');s.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*10+'deg')});
+  s.addEventListener('pointerleave',function(){s.style.setProperty('--rx','0deg');s.style.setProperty('--ry','0deg')});
+});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});document.querySelectorAll('.step').forEach(function(s){io.observe(s)})}else{document.querySelectorAll('.step').forEach(function(s){s.classList.add('in')})}
+var tls=document.querySelectorAll('.tl');
+function onScroll(){var h=document.documentElement;document.getElementById('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+'%';
+  tls.forEach(function(t){var r=t.getBoundingClientRect(),p=(innerHeight*.65-r.top)/r.height;t.style.setProperty('--p',Math.max(0,Math.min(1,p))*100+'%')})}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+addEventListener('pointermove',function(e){var d=document.getElementById('spot');d.style.setProperty('--sx',e.clientX+'px');d.style.setProperty('--sy',e.clientY+'px')});
+(function(){
+  var c=document.getElementById('net'),x=c.getContext('2d'),W,H,P=[],U=[],mouse={x:-999,y:-999},cols=['#e50914','#ff6a00','#2d8cff'];
+  function size(){W=c.width=innerWidth;H=c.height=innerHeight}
+  function init(){P=[];var n=Math.min(90,Math.floor(W*H/15000));for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5,c:cols[i%3]})}
+  addEventListener('resize',function(){size();init()});
+  addEventListener('pointermove',function(e){mouse.x=e.clientX;mouse.y=e.clientY});
+  setInterval(function(){if(P.length>1&&U.length<14){var a=P[Math.floor(Math.random()*P.length)],b=P[Math.floor(Math.random()*P.length)];if(a!==b&&Math.hypot(a.x-b.x,a.y-b.y)<150)U.push({a:a,b:b,t:0})}},120);
+  function draw(){
+    x.clearRect(0,0,W,H);
+    for(var i=0;i<P.length;i++){
+      var p=P[i];p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+      if(Math.hypot(p.x-mouse.x,p.y-mouse.y)<140){p.x+=(p.x-mouse.x)*.012;p.y+=(p.y-mouse.y)*.012}
+      x.shadowColor=p.c;x.shadowBlur=10;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,2,0,6.3);x.fill();x.shadowBlur=0;
+      for(var j=i+1;j<P.length;j++){var q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);
+        if(d<150){x.globalAlpha=(1-d/150)*.45;x.strokeStyle=p.c;x.lineWidth=1;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke();x.globalAlpha=1}}
+    }
+    for(var k=U.length-1;k>=0;k--){var u=U[k];u.t+=.03;if(u.t>=1){U.splice(k,1);continue}
+      var px=u.a.x+(u.b.x-u.a.x)*u.t,py=u.a.y+(u.b.y-u.a.y)*u.t;x.shadowColor='#fff';x.shadowBlur=14;x.fillStyle='#fff';x.beginPath();x.arc(px,py,2.6,0,6.3);x.fill();x.shadowBlur=0}
+    if(!RM)requestAnimationFrame(draw);
+  }
+  size();init();draw();
+})();
+</script>
+</body>
+</html>
